@@ -75,6 +75,8 @@ def main():
     except Exception as e:
         print(f"❌ Error durante la ejecucion: {e}")
         import traceback
+import utils.transport
+import utils.session
         traceback.print_exc()
         
     finally:
